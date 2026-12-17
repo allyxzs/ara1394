@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 456" role="img" aria-label="Prototype score by project">
+<rect width="880" height="456" fill="#1a0d12"/>
+<text x="40" y="48" font-family="monospace" font-size="24" font-weight="700" fill="#fff1e8">ARA 1394 — Prototype score by project</text>
+<text x="40" y="76" font-family="monospace" font-size="14" fill="#ffb59d">heuristic 0-100 · impact 60 · feasibility 40 · effort penalty up to 20</text>
+<text x="40" y="126" font-family="monospace" font-size="15" fill="#ffe4d6">Shade Sail for Bus Stops</text>
+<rect x="330" y="104" width="480" height="26" rx="13" fill="#ffffff" opacity="0.10"/>
+<rect x="330" y="104" width="398.4" height="26" rx="13" fill="#ff6b4a"/>
+<text x="822" y="124" font-family="monospace" font-size="15" font-weight="700" fill="#fff1e8">83.0</text>
+<text x="40" y="182" font-family="monospace" font-size="15" fill="#ffe4d6">Night Sky Postcards</text>
+<rect x="330" y="160" width="480" height="26" rx="13" fill="#ffffff" opacity="0.10"/>
+<rect x="330" y="160" width="338.4" height="26" rx="13" fill="#ff6b4a"/>
+<text x="822" y="180" font-family="monospace" font-size="15" font-weight="700" fill="#fff1e8">70.5</text>
+<text x="40" y="238" font-family="monospace" font-size="15" fill="#ffe4d6">Rainwater Reading Bench</text>
+<rect x="330" y="216" width="480" height="26" rx="13" fill="#ffffff" opacity="0.10"/>
+<rect x="330" y="216" width="336.0" height="26" rx="13" fill="#ff6b4a"/>
+<text x="822" y="236" font-family="monospace" font-size="15" font-weight="700" fill="#fff1e8">70.0</text>
+<text x="40" y="294" font-family="monospace" font-size="15" fill="#ffe4d6">Grandparent Story Booth</text>
+<rect x="330" y="272" width="480" height="26" rx="13" fill="#ffffff" opacity="0.10"/>
+<rect x="330" y="272" width="331.2" height="26" rx="13" fill="#ffb347"/>
+<text x="822" y="292" font-family="monospace" font-size="15" font-weight="700" fill="#fff1e8">69.0</text>
+<text x="40" y="350" font-family="monospace" font-size="15" fill="#ffe4d6">Micro Forest Kit</text>
+<rect x="330" y="328" width="480" height="26" rx="13" fill="#ffffff" opacity="0.10"/>
+<rect x="330" y="328" width="268.8" height="26" rx="13" fill="#ffb347"/>
+<text x="822" y="348" font-family="monospace" font-size="15" font-weight="700" fill="#fff1e8">56.0</text>
+<text x="40" y="406" font-family="monospace" font-size="15" fill="#ffe4d6">Solar Kite Signal</text>
+<rect x="330" y="384" width="480" height="26" rx="13" fill="#ffffff" opacity="0.10"/>
+<rect x="330" y="384" width="187.2" height="26" rx="13" fill="#c08497"/>
+<text x="822" y="404" font-family="monospace" font-size="15" font-weight="700" fill="#fff1e8">39.0</text>
+</svg>
